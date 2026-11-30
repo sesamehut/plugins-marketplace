@@ -75,14 +75,14 @@
     {
       "name": "llm-gateway",
       "description": "Integration spec for the Sesame Hut LLM gateway (llm.sesamehut.studio): call OpenAI GPT, Anthropic Claude and Google Gemini from any repository through the gateway with each vendor's own SDK, speech-to-text included, with the right base URLs, model names, key handling and error handling.",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "category": "developer-tools",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/sesamehut/llm-gateway.git",
         "path": "plugin",
-        "ref": "llm-gateway--v0.5.0",
-        "sha": "9237c1edfd8043af9ff475103baa03eb335351bf"
+        "ref": "llm-gateway--v0.5.1",
+        "sha": "94c717b837654c98e3e38ede9a59cb1a8a8d670d"
       }
     }
   ]

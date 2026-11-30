@@ -16,7 +16,7 @@ Sesame Hut 的插件索引。各插件的工具支持范围和安装方式以其
 | `sonara` | 0.1.0 | SONARA 音频库工作流 skill 集合 |
 | `agent-config-bridge` | 0.1.0 | Claude Code / Codex 项目级 agent 配置桥：只读漂移哨兵，以及计划确认后才落盘的同步；覆盖项目 skill、入口指令、规则分片与 hook 意图 |
 | `casement` | 0.0.1-alpha.12 | Alpha 测试版：虚拟机开通、代理协议配置与连接维护，可按需配置使用者提供的住宅 ISP 出口；支持 Claude Code / Codex |
-| `llm-gateway` | 0.5.0 | 团队 LLM 网关的接入规范：在任意仓库里经网关、用各家官方 SDK 调用 GPT、Claude 和 Gemini，包括语音转文字和实时字幕，并说明怎样用 GitHub 登录自助领 key，维护者直接建项目、改白名单；支持 Claude Code / Codex |
+| `llm-gateway` | 0.5.1 | 团队 LLM 网关的接入规范：在任意仓库里经网关、用各家官方 SDK 调用 GPT、Claude 和 Gemini，包括语音转文字和实时字幕，并说明怎样用 GitHub 登录自助领 key，维护者直接建项目、改白名单；支持 Claude Code / Codex |
 
 ## 新增插件
 
