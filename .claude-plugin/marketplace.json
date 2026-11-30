@@ -84,6 +84,19 @@
         "ref": "llm-gateway--v0.5.1",
         "sha": "94c717b837654c98e3e38ede9a59cb1a8a8d670d"
       }
+    },
+    {
+      "name": "loft",
+      "description": "How the Sesame Hut studio uses the shared task board on Loft: look before creating a task, say what done means, move it along as the work goes, and hand it over for review with what was done and how to check it.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sesamehut/loft.git",
+        "path": "plugin",
+        "ref": "loft--v0.1.0",
+        "sha": "4777d306894cd24b15e19018b75c5f9ac15ec286"
+      }
     }
   ]
 }
