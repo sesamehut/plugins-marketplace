@@ -74,15 +74,15 @@
     },
     {
       "name": "llm-gateway",
-      "description": "Integration spec for the Sesame Hut LLM gateway (llm.sesamehut.studio): call OpenAI GPT, Anthropic Claude and Google Gemini from any repository through the gateway with each vendor's own SDK, speech-to-text included, plus generating and editing images with Nano Banana, with the right base URLs, model names, key handling and error handling.",
-      "version": "0.6.0",
+      "description": "Integration spec for the Sesame Hut LLM gateway (llm.sesamehut.studio): call OpenAI GPT, Anthropic Claude and Google Gemini from any repository through the gateway with each vendor's own SDK, speech-to-text and video generation included, plus generating and editing images with Nano Banana, with the right base URLs, model names, key handling and error handling.",
+      "version": "0.7.0",
       "category": "developer-tools",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/sesamehut/llm-gateway.git",
         "path": "plugin",
-        "ref": "llm-gateway--v0.6.0",
-        "sha": "7e00d3ee25a2aacfccefad6b5a38c384052c910e"
+        "ref": "llm-gateway--v0.7.0",
+        "sha": "f95d8d0561f1c408510a4aaada2909492c1b6ab5"
       }
     },
     {
