@@ -87,15 +87,15 @@
     },
     {
       "name": "loft",
-      "description": "How the Sesame Hut studio uses the shared task board on Loft: look before creating a task, say what done means, move it along as the work goes, and hand it over for review with what was done and how to check it.",
-      "version": "0.1.0",
+      "description": "How the Sesame Hut studio uses the shared task board on Loft: look before creating a task, say what done means, move it along as the work goes, write down what was done and how to check it, and mark it done, hand it over for review or close it.",
+      "version": "0.2.0",
       "category": "productivity",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/sesamehut/loft.git",
         "path": "plugin",
-        "ref": "loft--v0.1.0",
-        "sha": "4777d306894cd24b15e19018b75c5f9ac15ec286"
+        "ref": "loft--v0.2.0",
+        "sha": "c6d0b66a9b510fa2ff909a21ffe7e340d92359df"
       }
     }
   ]
